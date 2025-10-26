@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Hiraya - Reservation System</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div class="login-page" id="loginPage">
+        <div class="login-background">
+            <div class="bg-section">
+                <img src="img/logo.png" alt="Club Hiraya Logo" class="bg-image" loading="lazy">
+            </div>
+            <div class="bg-section">
+                <img src="img/image.png" alt="Club Interior" class="bg-image" loading="lazy">
+            </div>
+        </div>
+        <div class="login-content">
+            <div class="logo-container">
+                <div class="logo-placeholder" title="Replace with {logo_placeholder}">CH</div>
+                <p class="tagline">The place where fun comes alive.</p>
+            </div>
+            <div class="welcome-text">
+                <p class="subtitle">WELCOME TO</p>
+                <h1>Club Hiraya</h1>
+                <p class="description">Dine. Chill. And rock the night away!</p>
+            </div>
+            <form class="login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <div class="form-label">Employee Login</div>
+                    <input type="email" class="form-input" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" class="form-input" placeholder="Password" required>
+                </div>
+                <button type="submit" class="login-button">Confirm Log In</button>
+            </form>
+        </div>
+    </div>
+</body>
